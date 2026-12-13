@@ -1,0 +1,129 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nordensgard.se/#organization",
+      "name": "NordensGård",
+      "url": "https://nordensgard.se/",
+      "email": "info@nordensgard.se",
+      "telephone": "+46103330634"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://nordensgard.se/tjanster/snorojning-och-vintertjanster/#service",
+      "url": "https://nordensgard.se/tjanster/snorojning-och-vintertjanster/",
+      "name": "Snöröjning för villa, BRF och företag",
+      "description": "Snöskottning, plogning och halkbekämpning för uppfarter, bostadsgårdar och industriområden. Vi tar emot förfrågningar i hela Sverige och bekräftar tillgänglighet per adress.",
+      "provider": {
+        "@id": "https://nordensgard.se/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Sverige"
+      },
+      "serviceType": [
+        "Snöskottning",
+        "Snöplogning",
+        "Halkbekämpning",
+        "Vinterunderhåll"
+      ],
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "serviceUrl": "https://nordensgard.se/tjanster/snorojning-och-vintertjanster/#sno-offert",
+        "servicePhone": {
+          "@type": "ContactPoint",
+          "telephone": "+46103330634",
+          "contactType": "Offert"
+        }
+      },
+      "mainEntityOfPage": {
+        "@id": "https://nordensgard.se/tjanster/snorojning-och-vintertjanster/"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://nordensgard.se/offert-pa-snorojning-pris-rut-avtal/#article",
+      "isPartOf": {
+        "@id": "https://nordensgard.se/offert-pa-snorojning-pris-rut-avtal/"
+      },
+      "headline": "Offert på snöröjning – så jämför du pris och villkor",
+      "datePublished": "2026-12-13T22:50:59+00:00",
+      "dateModified": "2026-12-13T22:50:59+00:00",
+      "mainEntityOfPage": {
+        "@id": "https://nordensgard.se/offert-pa-snorojning-pris-rut-avtal/"
+      },
+      "publisher": {
+        "@id": "https://nordensgard.se/#organization"
+      },
+      "articleSection": [
+        "Blogg"
+      ],
+      "inLanguage": "sv-SE",
+      "about": {
+        "@id": "https://nordensgard.se/tjanster/snorojning-och-vintertjanster/#service"
+      },
+      "url": "https://nordensgard.se/offert-pa-snorojning-pris-rut-avtal/",
+      "hasPart": {
+        "@id": "https://nordensgard.se/offert-pa-snorojning-pris-rut-avtal/#fragor"
+      },
+      "citation": [
+        "https://www.skatteverket.se/privat/fastigheterochbostad/rotarbeteochrutarbete/safungerarrutavdraget.html",
+        "https://www.skatteverket.se/privat/fastigheterochbostad/rotochrutarbete/listaoverrutarbeten.106.5c1163881590be297b53de7.html"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://nordensgard.se/offert-pa-snorojning-pris-rut-avtal/#fragor",
+      "inLanguage": "sv-SE",
+      "isPartOf": {
+        "@id": "https://nordensgard.se/offert-pa-snorojning-pris-rut-avtal/"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Kan jag få en offert utan att veta exakt antal kvadratmeter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Ange ungefärlig längd och bredd eller antal bilplatser, portar och gångar. Ett foto på infarten hjälper oss att bedöma om en maskin kommer fram."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ingår snövallen som plogbilen lämnar vid infarten?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Be att få det inskrivet i offerten. Om vägen plogas efter att uppfarten har skottats kan ett nytt besök behövas. Fråga vad det besöket kostar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ingår sandning och bortforsling av snö i plogningen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Det beror på avtalet. Plogning flyttar undan snön på plats. Sandning ger bättre grepp och bortforsling innebär att snön transporteras bort. Be om separata priser om du behöver flera tjänster."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kan jag be om pris på snöröjning på flera orter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Skicka postnummer, ytor och önskade tider för varje fastighet i samma mejl. NordensGård kontrollerar tillgängligheten på varje ort innan vi bekräftar något uppdrag."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Bokar jag en utryckning när jag mejlar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nej. Mejlet är en förfrågan. Du får besked om tillgänglighet, pris, utförare och villkor innan du tar ställning."
+          }
+        }
+      ],
+      "about": {
+        "@id": "https://nordensgard.se/tjanster/snorojning-och-vintertjanster/#service"
+      }
+    }
+  ]
+}
