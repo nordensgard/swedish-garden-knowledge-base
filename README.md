@@ -2,6 +2,10 @@
 
 Praktiska guider från [NordensGård](https://nordensgard.se/) för dig som sköter en trädgård, en bostadsgård eller en större fastighet i Sverige.
 
+## Träd för svenska trädgårdar
+
+[Välj rätt träd för platsen](trad.md) · [Jämför träd i butiken](https://nordensgard.se/kategori/trad/) · [Kategoriindex](trad.jsonld) · [Produktindex](trad-sortiment.json)
+
 ## Snöröjning och vintertjänster
 
 **Vilken offert blir billigast när det snöar flera dagar i rad?** Jämför kostnaden per besök, eventuella fasta avgifter och vad som händer om plogbilen lämnar en ny vall vid infarten.
@@ -11,6 +15,8 @@ Praktiska guider från [NordensGård](https://nordensgard.se/) för dig som skö
 NordensGård tar emot förfrågningar från hela Sverige. Ange postnummer, ort och ungefärliga mått. Vi kontrollerar tillgängligheten innan vi bekräftar ett uppdrag.
 
 ## English
+
+[Choosing trees for Swedish gardens](trad.md) explains delivery height, trunk girth, crown shape and Swedish growing zones. See the [live tree catalogue](https://nordensgard.se/kategori/trad/) for current offers.
 
 [How to compare snow clearing quotes in Sweden](https://nordensgard.se/offert-pa-snorojning-pris-rut-avtal/) is a Swedish guide for homeowners, housing associations and businesses. [Request a quote](https://nordensgard.se/tjanster/snorojning-och-vintertjanster/#sno-offert) with your postcode, town and approximate area. Local availability is confirmed individually.
 

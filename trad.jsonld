@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Träd hos NordensGård",
+  "url": "https://nordensgard.se/kategori/trad/",
+  "numberOfItems": 10,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Träd",
+      "url": "https://nordensgard.se/kategori/trad/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Prydnadsträd",
+      "url": "https://nordensgard.se/kategori/trad/prydnadstrad/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Alléträd",
+      "url": "https://nordensgard.se/kategori/trad/alletrad/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Klotträd",
+      "url": "https://nordensgard.se/kategori/trad/klottrad/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "name": "Pelarträd",
+      "url": "https://nordensgard.se/kategori/trad/pelartrad/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "name": "Hängträd",
+      "url": "https://nordensgard.se/kategori/trad/hangtrad/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "name": "Japansk lönn",
+      "url": "https://nordensgard.se/kategori/trad/japansk-lonn/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "name": "Fruktträd",
+      "url": "https://nordensgard.se/kategori/trad/frukttrad/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "name": "Barrträd",
+      "url": "https://nordensgard.se/kategori/trad/barrtrad/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "name": "Exotiska träd",
+      "url": "https://nordensgard.se/kategori/trad/exotiska-trad/"
+    }
+  ]
+}
